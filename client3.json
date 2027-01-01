@@ -1,0 +1,16 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Astungw/pachca-cimd-probe@main/client3.json",
+  "client_name": "pachca-cimd-probe-3",
+  "redirect_uris": [
+    "https://example.com/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "icon_url": "https://{DOMAIN}/icon.png",
+  "logo_uri": "https://{DOMAIN}/logo.png"
+}
