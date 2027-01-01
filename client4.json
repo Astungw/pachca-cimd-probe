@@ -1,0 +1,19 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/Astungw/pachca-cimd-probe@main/client4.json",
+  "client_name": "pachca-cimd-probe-4",
+  "redirect_uris": [
+    "https://example.com/callback"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "response_types": [
+    "code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "logo_uri": "https://dcrup7d5jnh0vsjne0egwu8aoffaizx66.oast.live/logo.png",
+  "icon_url": "https://dcrup7d5jnh0vsjne0egwu8aoffaizx66.oast.live/icon.png",
+  "client_uri": "https://dcrup7d5jnh0vsjne0egwu8aoffaizx66.oast.live/home",
+  "tos_uri": "https://dcrup7d5jnh0vsjne0egwu8aoffaizx66.oast.live/tos",
+  "policy_uri": "https://dcrup7d5jnh0vsjne0egwu8aoffaizx66.oast.live/policy"
+}
