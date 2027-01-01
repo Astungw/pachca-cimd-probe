@@ -1,0 +1,8 @@
+{
+  "client_id": "https://astungw.github.io/pachca-cimd-probe/client.json",
+  "client_name": "pachca-cimd-probe",
+  "redirect_uris": ["https://example.com/callback"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
